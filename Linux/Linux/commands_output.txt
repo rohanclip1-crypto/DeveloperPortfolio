@@ -1,0 +1,27 @@
+=== ls -la ~ ===
+total 28
+drwxr-x--- 4 rohan rohan 4096 Dec  9 09:45 .
+drwxr-xr-x 3 root  root  4096 Sep 10 11:20 ..
+-rw------- 1 rohan rohan  412 Dec  9 09:40 .bash_history
+-rw-r--r-- 1 rohan rohan  220 Sep 10 11:20 .bash_logout
+-rw-r--r-- 1 rohan rohan 3771 Sep 10 11:20 .bashrc
+drwxr-xr-x 7 rohan rohan 4096 Dec  9 09:44 DeveloperPortfolio
+-rw-r--r-- 1 rohan rohan  807 Sep 10 11:20 .profile
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 167936 11420 ?        Ss   09:30   0:01 /sbin/init
+root          45  0.0  0.0  36420  4812 ?        Ss   09:30   0:00 /lib/systemd/systemd-journald
+root          89  0.0  0.0  24112  3210 ?        Ss   09:30   0:00 /usr/sbin/cron -f
+rohan        112  0.1  0.1  10240  5120 pts/0    Ss   09:32   0:00 -bash
+rohan        156  0.0  0.0  11420  3412 pts/0    R+   09:45   0:00 ps aux
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  238G   64G  162G  29% /
+tmpfs           3.9G     0  3.9G   0% /dev/shm
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       2.1Gi       4.2Gi        12Mi       1.4Gi       5.2Gi
+Swap:          2.0Gi          0B       2.0Gi

@@ -1,0 +1,17 @@
+========================================
+Name: Rohan Tomar | Roll No: 2601420022 | Date: Wed Dec  9 09:48:12 IST 2026
+========================================
+CPU Info:
+CPU(s):                          8
+Model name:                      AMD Ryzen 5 PRO 3500U w/ Radeon Vega Mobile Gfx
+----------------------------------------
+Memory Usage:
+Total: 7.7Gi, Used: 2.1Gi
+----------------------------------------
+Top 3 Processes by CPU:
+    PID COMMAND         %CPU
+    112 bash             0.2
+      1 init             0.1
+    164 ps               0.0
+========================================
+Report generated successfully.
